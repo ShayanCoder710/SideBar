@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SideBar</title>
+
+    <style>
+
+        @font-face {
+            font-family: "FiraCode";
+            src: url(./FiraCode-Medium.ttf);
+        }
+        * {
+            user-select: none;
+            font-family:"FiraCode";
+            color: #cfcfcf;
+        }
+        body {
+            background-color: #202020;
+        }
+        a {
+            text-decoration: none;
+        }
+        ul {
+            list-style: outside;
+        }
+        button {
+            all: unset;
+            text-align: left;
+            width: 37px;
+            height: 37px;
+            border-radius: 4px;
+            transition: all 0.4s ease-in-out;
+            font-size: 20px;
+            margin: 5px;
+        }
+        button:hover {
+            cursor: pointer;
+        }
+        #sidebar {
+            top: 0;
+            left: -300px;
+            position: fixed;
+            width: 300px;
+            height: 100%;
+            background-color: #303030;
+            transition: left 0.5s ease-in-out;
+            z-index: 1000;
+        }
+
+    </style>
+
+</head>
+<body>
+
+
+    <section>
+        <button onclick="o()"> === </button>
+    </section>
+
+
+    <section>
+        <h1 style="text-align: center;">Content WebSite</h1>
+    </section>
+
+
+    <section id="sidebar">
+        <button onclick="c()" style="font-size: 30px; margin: 10px;"> X </button>
+        <ul>
+            <li><a href="#">item0</a></li>
+            <li><a href="#">item1</a></li>
+            <li><a href="#">item2</a></li>
+            <li><a href="#">item3</a></li>
+            <li><a href="#">item4</a></li>
+            <li><a href="#">item5</a></li>
+        </ul>
+    </section>
+
+    
+    <script>
+
+        let sidebar = document.getElementById('sidebar')
+        let o = ()=>{
+            sidebar.style.left = '0px'
+        }
+        let c = ()=>{
+            sidebar.style.left = '-300px'
+        }
+
+    </script>
+
+
+</body>
+</html>
